@@ -328,6 +328,10 @@ The same gateways, safety rules and database table: [byteminus/laravel-bdpaygate
 
 Report vulnerabilities privately: see [SECURITY.md](SECURITY.md).
 
+## Who makes it
+
+Built and maintained by [ByteMinus](https://byteminus.com/).
+
 ## License
 
 MIT
